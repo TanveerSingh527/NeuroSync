@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+wellbeing-ui/build/
+dist/
+*.log
+
+# Environment & OS / IDE
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
